@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Raj Automobiles Jaijaipur and raj automobiles hasoud | Bajaj Dealer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #000;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #ff0000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff0000;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1558981806-ec527fa84c39') no-repeat center center/cover;
+            height: 500px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+
+        .section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .bikes {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .bike-card {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .bike-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .bike-card h3 {
+            margin: 15px 0;
+            color: #d32f2f;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: #d32f2f;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #000;
+        }
+
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px){
+            .bikes{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Raj Automobiles</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#models">Models</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Authorized Dealer of Bajaj Motorcycles<br>Jaijaipur and hasoud </h2>
+</section>
+
+<section class="section" id="models">
+    <h2>Our Popular Bajaj Models</h2>
+    <br>
+    <div class="bikes">
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65" alt="Pulsar">
+            <h3>Bajaj Pulsar</h3>
+            <p>Powerful performance with sporty design.</p>
+            <a href="#" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae" alt="Platina">
+            <h3>Bajaj Platina</h3>
+            <p>Best mileage and comfort for daily rides.</p>
+            <a href="#" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39" alt="Avenger">
+            <h3>Bajaj Avenger</h3>
+            <p>Cruise in style with superior comfort.</p>
+            <a href="#" class="btn">Enquire Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="about" style="background:#fff;">
+    <h2>About Raj Automobiles</h2>
+    <br>
+    <p>
+        Raj Automobiles Jaijaipur and raj automobiles haoud is an authorized subdealer of Bajaj motorcycles.
+        We offer sales, service, genuine spare parts, and finance facilities.
+        Visit us for the best deals and latest models.
+    </p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p><strong>Address:</strong> Main Road, Jaijaipur and milan chouk hasoud </p>
+    <p><strong>Phone:</strong> +91 9098505388</p>
+    <p><strong>Email:</strong> rajautomobiles916@email.com</p>
+    <br>
+    <a href="#" class="btn"> come and visit now</a>
+</section>
+
+<footer>
+    <p>© 2026 Raj Automobiles Jaijaipur  and raj automobiles hasoud| Authorized sub Dealer of Bajaj</p>
+</footer>
+
+</body>
+</html>
